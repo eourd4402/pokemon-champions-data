@@ -1,130 +1,130 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.01.87",
-  "generatedAt": "2026-12-01T08:33:47.881Z",
+  "dataVersion": "2026.12.02.88",
+  "generatedAt": "2026-12-02T15:08:51.797Z",
   "files": {
     "championsMc": {
       "path": "data/champions-mc.json",
-      "version": "2026.12.01.87",
+      "version": "2026.12.02.88",
       "bytes": 7713,
       "sha256": "cfccf4b1f15e00fd09a4ac223b81e22791dcd6aafe8a31659fa8e3e276ac8f45",
       "source": "Curated from Pokémon Champions Regulation M-C release data"
     },
-    "showdownAbilities": {
-      "path": "data/showdown-abilities.json",
-      "version": "2026.12.01.87",
-      "bytes": 30572,
-      "sha256": "4c2a65641613b3cd44c2153983a0acb3b1b85f2e87226ea408cc6ba287dd5916",
-      "source": "https://play.pokemonshowdown.com/data/abilities.js"
+    "championsLearnsets": {
+      "path": "data/champions-learnsets.json",
+      "version": "2026.12.02.88",
+      "bytes": 200413,
+      "sha256": "e906b61fe12c7304a32921d034590a0ce18ea50748184d77ca6b1d7f87f231f6",
+      "source": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/mods/champions/learnsets.ts"
     },
-    "showdownItems": {
-      "path": "data/showdown-items.json",
-      "version": "2026.12.01.87",
-      "bytes": 78233,
-      "sha256": "a64d9da0f72c0462a8b6bcb3ebfa6e94c30746ad3f696e6aa4399705abe5ccaa",
-      "source": "https://play.pokemonshowdown.com/data/items.js"
-    },
-    "abilityNamesCsv": {
-      "path": "data/ability_names.csv",
-      "version": "2026.12.01.87",
-      "bytes": 65898,
-      "sha256": "ce749a480b4320847fcf5656adf7af3b49830ef13da84fd43de1df5adf19e6c5",
-      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/ability_names.csv"
-    },
-    "moveNamesCsv": {
-      "path": "data/move_names.csv",
-      "version": "2026.12.01.87",
-      "bytes": 204666,
-      "sha256": "4c7956f12f3fdbaa6897ac61f8235d2d9ecb78d8428247692b4d56eb486e6ad4",
-      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/move_names.csv"
-    },
-    "movesCsv": {
-      "path": "data/moves.csv",
-      "version": "2026.12.01.87",
-      "bytes": 42366,
-      "sha256": "bda125c910e66d1117e7c9547f981aa137d9fb70fe1cba417d8c85590618d7eb",
-      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/moves.csv"
+    "championsItems": {
+      "path": "data/champions-items.ts",
+      "version": "2026.12.02.88",
+      "bytes": 15628,
+      "sha256": "6ef65fb0c302465dd9e72036b0d3db2440bf6f572944e0e77c017999fa92b769",
+      "source": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/mods/champions/items.ts"
     },
     "abilitiesCsv": {
       "path": "data/abilities.csv",
-      "version": "2026.12.01.87",
-      "bytes": 7074,
-      "sha256": "74c3588ad48e08e54ff01f432899a4028c3e91508bbd53201df85e1f6b9e9ef3",
+      "version": "2026.12.02.88",
+      "bytes": 7096,
+      "sha256": "cdbb24eef35c25b60d0b8d11c444e5463b2265625db7dc4e81095ac12b3fdddc",
       "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/abilities.csv"
     },
     "championsMoves": {
       "path": "data/champions-moves.ts",
-      "version": "2026.12.01.87",
-      "bytes": 19212,
-      "sha256": "bcd4263a7c72e8c1d9ec0e4ffb9f1b63e6d936994c79acfc0a33f2dcc3ab2f04",
+      "version": "2026.12.02.88",
+      "bytes": 18931,
+      "sha256": "ea129b01aebd5735f9043e3ddb0857d523a3f4d72fedf6f3d5277f1f27f8f796",
       "source": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/mods/champions/moves.ts"
     },
-    "itemsCsv": {
-      "path": "data/items.csv",
-      "version": "2026.12.01.87",
-      "bytes": 59564,
-      "sha256": "f08cd6dc30b447cb91cbe9232c79052e8521f32f6105bb1489b5bfabf4ca3241",
-      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/items.csv"
-    },
-    "championsItems": {
-      "path": "data/champions-items.ts",
-      "version": "2026.12.01.87",
-      "bytes": 15884,
-      "sha256": "2bdaa053fe617ee859767bc4744cd1e00cddb994d7d9229bfb92d409c928c190",
-      "source": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/mods/champions/items.ts"
-    },
-    "showdownMoves": {
-      "path": "data/showdown-moves.json",
-      "version": "2026.12.01.87",
-      "bytes": 261001,
-      "sha256": "26909a321a7e4528d14a7dffd24173aa03a6845776cf41c39cc3d76f8e14616b",
-      "source": "https://play.pokemonshowdown.com/data/moves.json"
-    },
-    "speciesNamesCsv": {
-      "path": "data/pokemon_species_names.csv",
-      "version": "2026.12.01.87",
-      "bytes": 414652,
-      "sha256": "dccdc3dfaae50ab69802b97eeeb7418d5aadf00664366d0c91f73c02345850ce",
-      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_species_names.csv"
-    },
-    "showdownPokedex": {
-      "path": "data/showdown-pokedex.json",
-      "version": "2026.12.01.87",
-      "bytes": 524244,
-      "sha256": "e8fddabe34fb7b2c326893150059e6ec4d0741ea6b021e1b33f3f250abc36876",
-      "source": "https://play.pokemonshowdown.com/data/pokedex.json"
-    },
-    "itemNamesCsv": {
-      "path": "data/item_names.csv",
-      "version": "2026.12.01.87",
-      "bytes": 498800,
-      "sha256": "04f66fe721d603a45a28a3e27007f0e21816f065721e1d5f64acf81784c60458",
-      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/item_names.csv"
-    },
-    "championsLearnsets": {
-      "path": "data/champions-learnsets.json",
-      "version": "2026.12.01.87",
-      "bytes": 184282,
-      "sha256": "082a14316b060b69473199562452d593c4d325d7955451293275db460c7fc085",
-      "source": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/mods/champions/learnsets.ts"
+    "movesCsv": {
+      "path": "data/moves.csv",
+      "version": "2026.12.02.88",
+      "bytes": 42366,
+      "sha256": "bda125c910e66d1117e7c9547f981aa137d9fb70fe1cba417d8c85590618d7eb",
+      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/moves.csv"
     },
     "legacyKoreanNames": {
       "path": "data/korean_names.txt",
-      "version": "2026.12.01.87",
+      "version": "2026.12.02.88",
       "bytes": 14545,
       "sha256": "b842d1be30e253f94468d9726286757c2a9fcf563b5d202c97f78af2815c2c52",
       "source": "https://raw.githubusercontent.com/jayckaiser/korean-pokemon/master/korean_pokemon/names/ko.txt"
     },
+    "itemsCsv": {
+      "path": "data/items.csv",
+      "version": "2026.12.02.88",
+      "bytes": 59564,
+      "sha256": "f08cd6dc30b447cb91cbe9232c79052e8521f32f6105bb1489b5bfabf4ca3241",
+      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/items.csv"
+    },
+    "showdownItems": {
+      "path": "data/showdown-items.json",
+      "version": "2026.12.02.88",
+      "bytes": 78265,
+      "sha256": "b34cbfd5ecaaa21106dbb52e7d5cc841c2508357677569b58421521a03bd587b",
+      "source": "https://play.pokemonshowdown.com/data/items.js"
+    },
+    "moveNamesCsv": {
+      "path": "data/move_names.csv",
+      "version": "2026.12.02.88",
+      "bytes": 204666,
+      "sha256": "4c7956f12f3fdbaa6897ac61f8235d2d9ecb78d8428247692b4d56eb486e6ad4",
+      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/move_names.csv"
+    },
+    "showdownAbilities": {
+      "path": "data/showdown-abilities.json",
+      "version": "2026.12.02.88",
+      "bytes": 30669,
+      "sha256": "3b31f3687efdca873cf6ebbe872a0340e55ca402049470b00ada930b41076952",
+      "source": "https://play.pokemonshowdown.com/data/abilities.js"
+    },
+    "abilityNamesCsv": {
+      "path": "data/ability_names.csv",
+      "version": "2026.12.02.88",
+      "bytes": 65918,
+      "sha256": "3ab56e90e939cc12fb3a351961fa43d7f65339fc812230f8e780af8c689f046c",
+      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/ability_names.csv"
+    },
+    "itemNamesCsv": {
+      "path": "data/item_names.csv",
+      "version": "2026.12.02.88",
+      "bytes": 498800,
+      "sha256": "04f66fe721d603a45a28a3e27007f0e21816f065721e1d5f64acf81784c60458",
+      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/item_names.csv"
+    },
+    "speciesNamesCsv": {
+      "path": "data/pokemon_species_names.csv",
+      "version": "2026.12.02.88",
+      "bytes": 414652,
+      "sha256": "dccdc3dfaae50ab69802b97eeeb7418d5aadf00664366d0c91f73c02345850ce",
+      "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/pokemon_species_names.csv"
+    },
     "abilityFlavorKo": {
       "path": "data/ability-flavor-ko.json",
-      "version": "2026.12.01.87",
+      "version": "2026.12.02.88",
       "bytes": 26172,
       "sha256": "c5d9b9c74db60b130043c34d643a17a6f54ea533990e9d10d9b79d880a42851c",
       "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/ability_flavor_text.csv"
     },
+    "showdownMoves": {
+      "path": "data/showdown-moves.json",
+      "version": "2026.12.02.88",
+      "bytes": 261001,
+      "sha256": "26909a321a7e4528d14a7dffd24173aa03a6845776cf41c39cc3d76f8e14616b",
+      "source": "https://play.pokemonshowdown.com/data/moves.json"
+    },
+    "showdownPokedex": {
+      "path": "data/showdown-pokedex.json",
+      "version": "2026.12.02.88",
+      "bytes": 524191,
+      "sha256": "461e4cbc6154a1481838da0c7f420fe64b69e5305b6752174b25a7019e54a6fb",
+      "source": "https://play.pokemonshowdown.com/data/pokedex.json"
+    },
     "moveFlavorKo": {
       "path": "data/move-flavor-ko.json",
-      "version": "2026.12.01.87",
+      "version": "2026.12.02.88",
       "bytes": 102062,
       "sha256": "2afa2424c1caa8a3c5112ba83688f84358d0d77478b53ee9199c43d296c0af98",
       "source": "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv/move_flavor_text.csv"
